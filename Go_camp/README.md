@@ -62,8 +62,7 @@ go mod init go_camp.com/go_camp
 > ディレクトリ構成
 
 ```
-.IntroProject
-│
+.Go_camp
 ├─ category01
 │　　├─ work01.go
 │　　└─ work01_test.go
