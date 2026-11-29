@@ -4,7 +4,7 @@
  * expectTypeOf：型を検証する関数
  */
 import { test, expect, expectTypeOf } from "vitest";
-import { hello } from "../main/001-hello.js";
+import { hello } from "../../main/category01/001-hello.js";
 
 test("hello", () => {
   // 値のテスト

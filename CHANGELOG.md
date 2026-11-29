@@ -2,13 +2,13 @@
 
 ## 2026-11-22
 - first Commit
-- Kotolin_Day1
+- Kotolin_camp
   - 算術演算
   - リスト
 
 ## 2026-11-23
 ### Added
-- Kotolin_Day2
+- Kotolin_camp
   - 取り出し
   - for文
   - 文字連結
@@ -25,3 +25,10 @@
 - Python_camp
   - README（開発環境）
   - データ読み込み
+
+## 2026-11-29
+### Added
+- Kotolin_camp
+  - ランダムの数値を出力
+- TypeScript_camp
+  - 数値配列の合計を返す
