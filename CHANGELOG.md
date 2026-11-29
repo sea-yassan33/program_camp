@@ -32,3 +32,7 @@
   - ランダムの数値を出力
 - TypeScript_camp
   - 数値配列の合計を返す
+### Added
+- Go_camp
+  - README（開発環境）
+  - 文字列出力
