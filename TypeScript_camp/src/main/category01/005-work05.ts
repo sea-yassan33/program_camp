@@ -19,3 +19,7 @@ function work05DisplayEmail(user: User): string {
   // emailがなければデフォルト値を返す
   return user.email ?? "(未登録)";
 }
+
+export function work05Name(user: User): string {
+  return `【名前】${user.name}`;
+}
