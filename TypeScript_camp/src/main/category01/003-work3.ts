@@ -1,4 +1,5 @@
 /**
+ * work03:
  * 数値配列の合計を返す
  */
 export function work03(nums: number[]): number {

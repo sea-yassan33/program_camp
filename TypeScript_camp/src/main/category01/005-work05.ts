@@ -1,6 +1,6 @@
 /**
  * 005-work05
- * 008: `id: number`、`name: string`、`email?: string` を持つ `User` 型を定義
+ * `id: number`、`name: string`、`email?: string` を持つ `User` 型を定義
  */
 
 // interfaceで定義
