@@ -25,3 +25,11 @@ uv sync --upgrade
 # pytestの導入
 uv add --dev pytest
 ```
+
+## ライブラリ
+
+|ライブラリ|version|
+|:---|:---|
+|pandas|^3.1.1|
+|python-dotenv|^1.2.5|
+|pytest|^9.2.0|
